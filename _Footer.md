@@ -1,1 +1,1 @@
-Data processing and analyzing method for roX2-RDD
+Data processing and analyzing method for article [roX2-RDD](https://www.science.org/doi/10.1126/sciadv.ado5716)
