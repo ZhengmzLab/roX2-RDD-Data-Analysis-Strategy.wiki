@@ -6,7 +6,7 @@ Tian, Simon Zhongyuan#,*; Yang, Yang#; Ning, Duo#; Fang, Ke#; Jing, Kai; Huang, 
 ## Section Index 
 | |
 |:----|
-|[1 RDD and ChIA-PET data processing](#1)|
+|[1 RDD and ChIA-PET data processing](#https://github.com/ZhengmzLab/roX2-RDD-Data-Analysis-Strategy/wiki/1.-RDD-and-ChIA%E2%80%90PET-data-processing)|
 |[2 RNA-seq data processing](#2)|
 |[3 Peak correlation](#3)|
 |[4 Loop corelation](#4)|
